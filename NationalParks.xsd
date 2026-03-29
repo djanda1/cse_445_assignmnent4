@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <xsd:element name="NationalParks">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element name="NationalPark">
+          <xsd:complexType>
+            <xsd:sequence>
+              <xsd:element name="Name"/>
+              <xsd:element name="Phone"/>
+              <xsd:element name="Address">
+                <xsd:complexType>
+                  <xsd:sequence>
+                    <xsd:element name="Number"/>
+                    <xsd:element name="Street"/>
+                    <xsd:element name="City"/>
+                    <xsd:element name="State"/>
+                    <xsd:element name="Zip"/>
+                  </xsd:sequence>
+                </xsd:complexType>
+              </xsd:element>
+            </xsd:sequence>
+            
+            <xsd:attribute name="Rating" use="optional"/>
+            <xsd:attribute name="NearestAirport" use="required"/>
+          </xsd:complexType>
+        </xsd:element>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
+
+</xsd:schema>
